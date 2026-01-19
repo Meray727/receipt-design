@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>receipt</title>
+</head>
+<style>
+    :root {
+    --main-color: #0057FF;
+    --secondary-color: grey;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+
+
+.header .logo img {
+
+    color: var(--main-color);
+}
+
+main {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+.title {
+    text-align: center;
+    line-height: 1.5;
+}
+
+.blue {
+    color: var(--main-color);
+}
+
+.title h2 {
+
+    letter-spacing: 3.5px;
+}
+
+.grey {
+    color: var(--secondary-color);
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+.billing-info {
+
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.booking-details {
+    background-color: #F1F1F1;
+    border: 1px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.billing-card {
+    background-color: #E8EFFC;
+    border: 1px solid var(--main-color);
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.big {
+    font-size: 20px;
+    color: var(--main-color);
+}
+
+.container {
+    width: 80%;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 10px 0;
+   box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.2);
+     
+}
+
+.p-status {
+    color: white;
+    background-color: var(--main-color);
+    width: fit-content;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.status {
+    margin-top: 10px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+}
+
+.status p {
+    margin: 0;
+}
+
+.stay-details h3 {
+    padding: 10px;
+    background-color: grey;
+    color: white;
+    border-radius: 12px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-bottom: 3px solid var(--main-color);
+}
+
+.payment-summary h3 {
+    background-color: #EEF2F8;
+    color: grey;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.description {
+    background-color: #EEF2F8;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.description p {
+    margin: 0;
+}
+
+.amount {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid grey;
+    align-items: center;
+}
+
+.amount2 {
+    border-bottom: 3px solid var(--main-color);
+}
+
+.total {
+    background-color: #EEF2F8;
+    margin-top: 10px;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.total p {
+    font-weight: bold;
+}
+
+.bold {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.bottom {
+    text-align: center;
+    color: gray;
+    margin-top: 10px;
+}
+
+.bottom a {
+    text-decoration: none;
+    color: var(--main-color);
+}
+
+.amount .dollar {
+    border: 1px solid var(--main-color);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+
+/* Mobile screen */
+@media screen and (min-width:360px) and (max-width:767px) {
+    .header {
+        width: 100%;
+    }
+
+    .header .title {
+        font-size: 10px;
+        width: 100%;
+    }
+
+    .header .logo img {
+        width: 80%;
+    }
+
+    .booking-details,
+    .billing-card {
+        padding: 5px;
+    }
+     .header .left{
+        display: none;
+    }
+    .logo{
+        width: 50%;
+    }
+    .title{
+        width: 100%;
+    }
+
+}
+
+/* Ipad screen */
+@media screen and (min-width:768px) and (max-width:991px) {
+    .header {
+        width: 100%;
+    }
+ 
+
+    .booking-details,
+    .billing-card {
+        width: 40%;
+    }
+    .header div{
+    width:calc(100%/3);
+}
+   
+}
+
+/* Desktop screen */
+@media screen and (min-width:992px) {
+
+    .booking-details,
+    .billing-card {
+        width: 40%;
+    }
+
+    .billing-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .header div{
+    width:calc(100%/3);
+}
+}
+
+
+</style>
+<body>
+    <main>
+        <div class="container">
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/Frame 13.svg" alt="">
+        
+        </div>
+        <div class="title">
+            <h1 class="blue">Bashar Katrib Hotel</h1>
+            <h2 class="grey">PAYMENT RECEIPT</h2>
+        </div>
+        <div class="left"></div>
+       
+    </div>
+     <section class="billing-info">
+        <div class="booking-details">
+            <p class="grey">Booking Id</p>
+            <p class="blue">Customer Name</p>
+            <p class="grey">Booking Date</p>
+
+        </div>
+        <div class="billing-card">
+            <p class="big">Billed To:</p>
+            <p>Customer Name</p>
+            <p>Customer Email</p>
+            <p>Customer phone</p>
+
+        </div>
+     </section>
+     <div class="status">
+        <p class="grey">STATUS</p>
+        <p class="p-status">CANCELLED</p>
+     </div>
+     <div class="stay-details">
+        <h3>STAY DETAILS</h3>
+        <div class="details">
+            <div>
+                <p class="bold">HOTEL</p>
+                <p>Hotel Ortiz-Kerluke2</p>
+            </div>
+            <div>
+                <p class="bold">LOCATION</p>
+                <p>Barcelona, Spain</p>
+            </div>
+            <div>
+                <p class="bold">ROOM TYPE</p>
+                <p>Deluxe Room</p>
+            </div>
+            <div>
+                <p class="bold">DATES</p>
+                <p>Jan 24 - Jan 28, 2026 (4 nights)</p>
+            </div>
+            <div>
+
+            </div>
+        </div>
+     </div>
+     <div class="payment-summary">
+        <h3>PAYMENT SUMMARY</h3>
+        <div class="description">
+            <p class="grey">Description</p>
+            <p class="grey">Amount</p></div>
+        <div class="amount">
+            <p>Accommodation (4 nights × $161.92)</p>
+            <p>$647.68</p>
+        </div>
+        <div class="amount">
+            <p>Service Fee (2.8%) </p>
+            <p>$18.14</p>
+        </div>
+        <div class="amount amount2">
+            <p>Taxes (1.64%) </p>
+            <p>$10.62</p>
+        </div>
+          <div class="amount total blue">
+            <p>TOTAL PAID </p>
+            <p class="dollar">$676.44</p>
+        </div>
+     </div>
+     <div class="bottom">
+     <p>Thank you for choosing Basharkatrib Hotel. We wish you a pleasant stay!</p>
+     <p>If you have any questions, please contact our support at <a href="">support@basharkatrib.com</a></p></div>
+
+
+
+
+
+     </div>
+    </main>
+</body>
+</html>
